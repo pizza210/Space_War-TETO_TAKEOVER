@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://ca8n1prvgjgbm"]
+
+[ext_resource type="Texture2D" uid="uid://qfpvliqdpn82" path="res://assets/PNG/Lasers/laserRed01.png" id="1_6vqwg"]
+[ext_resource type="Script" uid="uid://cagswx0joq31s" path="res://laser.gd" id="1_g6b45"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7vci3"]
+size = Vector2(6, 42)
+
+[node name="Laser" type="Area2D" unique_id=1677188869]
+script = ExtResource("1_g6b45")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=798707155]
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("1_6vqwg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=186313216]
+shape = SubResource("RectangleShape2D_7vci3")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=925076785]
+position = Vector2(-6, 21)
+rect = Rect2(3, 4, 6, 6)
