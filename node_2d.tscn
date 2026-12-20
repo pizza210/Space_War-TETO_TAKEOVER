@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dm1ogh47hpjqa"]
+
+[ext_resource type="Script" uid="uid://c58drk03esbo1" path="res://Game.gd" id="1_wtcfe"]
+[ext_resource type="PackedScene" uid="uid://b3ax0a2qdskvr" path="res://player.tscn" id="2_0e48y"]
+
+[node name="Game" type="Node2D" unique_id=80217910]
+script = ExtResource("1_wtcfe")
+
+[node name="Player" parent="." unique_id=1430629759 instance=ExtResource("2_0e48y")]
+position = Vector2(270, 850)
+
+[node name="PlayerSpawnPos" type="Marker2D" parent="." unique_id=1405550497]
+position = Vector2(270, 850)
