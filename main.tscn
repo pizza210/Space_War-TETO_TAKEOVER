@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cpymigydsqrrn"]
+
+[ext_resource type="Script" uid="uid://dk22wopvq354w" path="res://main.gd" id="1_h2yge"]
+[ext_resource type="Texture2D" uid="uid://r0wllddgtkqh" path="res://assets/Backgrounds/purple.png" id="1_ig7tw"]
+[ext_resource type="Texture2D" uid="uid://cyytm0q0vgwam" path="res://assets/PNG/playerShip3_green.png" id="2_0xm2m"]
+
+[node name="Main" type="Node2D" unique_id=1748770328]
+script = ExtResource("1_h2yge")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1903007304]
+texture_repeat = 2
+position = Vector2(270, 479)
+texture = ExtResource("1_ig7tw")
+region_enabled = true
+region_rect = Rect2(0, 0, 540, 960)
+
+[node name="Ship" type="Sprite2D" parent="." unique_id=837551486]
+position = Vector2(270, 850)
+texture = ExtResource("2_0xm2m")
+
+[node name="Timer" type="Timer" parent="." unique_id=1546648013]
+wait_time = 0.25
+one_shot = true
