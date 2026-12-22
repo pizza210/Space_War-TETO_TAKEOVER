@@ -1,5 +1,5 @@
 # Space_Wars-TETO_TAKEOVER
-Playable Link: 
+Playable Link: https://lemmepanic.itch.io/space-war-teto-takeover
 
 A arcade space shooter like game that I created as my first project, Made by using Godot and gdscript.
 
@@ -22,7 +22,7 @@ Spaceship, laser, and background (kenny Game asset): https://kenney.nl/assets/sp
 Music (MixKit): https://mixkit.co/free-sound-effects/space-shooter/
 Enemy asset: Teto plushie
 
-I also take help of a Tutorial because I got stuck while making bullets and enemies TvT
+I also take help of a Tutorial because I got stuck while making enemies TvT
 Youtube Channel name: (Coding Cush) https://www.youtube.com/watch?v=e446Cj56FE4&list=PLdvQ6Wg5aND0&index=14
 
 # Note To  Reviewers:
